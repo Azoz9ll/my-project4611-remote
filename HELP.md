@@ -1,5 +1,5 @@
 Git and GitHub Workflow
-
+![Git and GitHub Workflow](git-workflow.png)
 1. Create a Repository
 
 * Create a project directory.
